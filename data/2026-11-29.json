@@ -1,0 +1,59 @@
+{
+ "date": "2026-11-29",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Métiers d’art · Métal",
+   "title": "Figural Pendant",
+   "creator": "",
+   "year": "400–700",
+   "medium": "cast gold",
+   "image": "https://openaccess-cdn.clevelandart.org/1946.80/1946.80_web.jpg",
+   "link": "https://clevelandart.org/art/1946.80",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "This emphatically male figure combines a human body with a composite animal head. The antlers are the stag's; the snout, perhaps a snarling feline's; and the hair is formed of braided serpents whose heads hiss from the figure's shoulders. The extended tongue may convey aggression or perhaps death because dying animals are depicted with lolling tongues. Either condition is in keeping with the creature's ferocity."
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Recycled plastic shingles cover Dutch swimming centre by Slangen+Koenis Architects",
+   "extract": "Local studio Slangen + Koenis Architects has completed the National Swimming Centre De Tongelreep in the Netherlands, cloaking the building in over 30,000 recycled plastic shingles designed by materials start-up Pretty Plastic. The post Recycled plastic shingles cover Dutch swimming centre by Slangen+Koenis Architects appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/11/29/tongelreep-swimming-centre-slangenkoenis-architects/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "54 mirror-polished metallic spheres and inscribed memorial wall anchor remembrance garden in riga",
+   "extract": "designed by alps landscape workshop and design studio h2e in riga, latvia, the zolitūde remembrance garden commemorates the victims of the 2013 collapse within a therapeutic neighborhood park. The post 54 mirror-polished metallic spheres and inscribed memorial wall anchor remembrance garden in riga appeared first on designboom | architecture & design magazine .",
+   "link": "https://www.designboom.com/art/54-mirror-polished-metallic-spheres-inscribed-memorial-wall-zolitude-remembrance-garden-riga/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "Palace of the Parliament in Bucharest: The Contested Authorship of the World's Heaviest Building",
+   "extract": "In the center of Bucharest , about a kilometer and a half from the Old Town, stands the world's heaviest building . The Palace of Parliament , the seat of Romania's legislature, occupies Dealul Arsenalului, a hill at the western end of Bulevardul Unirii. This straight avenue crosses the city centre from east to west for roughly three kilometers, passing through Piața Unirii, before ending in front of the palace's…",
+   "link": "https://www.archdaily.com/1188668/palace-of-the-parliament-in-bucharest-the-contested-authorship-of-the-worlds-heaviest-building",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Photoshop",
+   "app": "Photoshop",
+   "title": "Estampiller tous les calques visibles",
+   "intro": "Crée un calque fusionné sans toucher à tes calques d'origine.",
+   "steps": [
+    "Place-toi tout en haut de la pile",
+    "Utilise le raccourci pour obtenir une copie aplatie",
+    "Retouche ce calque ou applique un filtre dessus"
+   ],
+   "shortcut": "Ctrl/Cmd + Alt/Opt + Maj + E",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/photoshop/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=metalwork"
+ ]
+}
