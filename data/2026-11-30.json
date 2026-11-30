@@ -1,0 +1,59 @@
+{
+ "date": "2026-11-30",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Architecture · Dessin",
+   "title": "Nudes in a Landscape",
+   "creator": "Jean-Jacques-François Lebarbier, called Le Barbier L’Aîné",
+   "year": "1781",
+   "medium": "Pen and black ink and watercolor",
+   "image": "https://openaccess-cdn.clevelandart.org/2018.50/2018.50_web.jpg",
+   "link": "https://clevelandart.org/art/2018.50",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "Le Barbier’s watercolor reflects the taste for Neoclassicism in late 18th-century France. In addition to the representation of nude figures, the artist’s admiration for antique art and architecture is also seen in the statuesque group of robed women standing in the central middle ground and the classicizing round temple on the right."
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Foomann Architects designs timber-clad Melbourne home to resemble an &quot;urban barn&quot;",
+   "extract": "Australian architecture studio Foomann Architects has completed Taranaki Avenue, a family home in Melbourne clad in silvery spruce planks. The post Foomann Architects designs timber-clad Melbourne home to resemble an &quot;urban barn&quot; appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/11/30/foomann-archirects-taranaki-avenue/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "meet ardan, the colorful little robot giving workplace automation a friendlier look",
+   "extract": "moving away from the familiar humanoid silhouette, the robot uses rounded proportions, concealed mechanics, and a playful color palette to rethink how people interact with workplace automation. The post meet ardan, the colorful little robot giving workplace automation a friendlier look appeared first on designboom | architecture & design magazine .",
+   "link": "https://www.designboom.com/technology/ardan-colorful-little-robot-workplace-automation-friendlier-look-heirloom-verne-robotics/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "Stålberg House / Claesson Koivisto Rune Architects",
+   "extract": "The island in Valdemaren lake is characterised by traditional cottages set among old trees and natural meadows. At the centre of the island the sense is of inland 19th century rural 'village'. Lakeside it is different. The large, meandering lake gives a sense of open archipelago.",
+   "link": "https://www.archdaily.com/1188645/stalberg-house-claesson-koivisto-rune-architects",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Photoshop",
+   "app": "Photoshop",
+   "title": "Dupliquer et isoler des calques",
+   "intro": "Deux gestes avec la touche Alt/Option qui font gagner du temps.",
+   "steps": [
+    "Alt/Opt + glisser un calque : le duplique",
+    "Alt/Opt + clic sur l'œil d'un calque : l'isole",
+    "Refais le geste pour tout réafficher"
+   ],
+   "shortcut": "Alt/Opt + clic sur l'œil",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/photoshop/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=drawing%20architecture"
+ ]
+}
