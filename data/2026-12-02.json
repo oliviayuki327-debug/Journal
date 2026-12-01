@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-02",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Métiers d’art · Bois",
+   "title": "Headrest",
+   "creator": "",
+   "year": "1800s–1900s",
+   "medium": "Wood",
+   "image": "https://openaccess-cdn.clevelandart.org/2010.198/2010.198_web.jpg",
+   "link": "https://clevelandart.org/art/2010.198",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "The shape of this four-legged headrest alludes to cattle, whether bull, ox, or cow. This reference services from the fact that these animals are a source of wealth but also act as mediators between the living and the dead. In earlier days, both headrests and cattle were used in dowry transactions."
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "AK Sleeper Sofa by Another Kind among 10 new products on Dezeen Showroom",
+   "extract": "A Scandi-style sofa bed put into production after the original piece went viral is among 11 new products published on our Showroom section. AK Sleeper Sofa by Another Kind Danish company Another Kind's flagship product is a sofa bed designed to look as good as a bed as it does as a sofa. The AK […] The post AK Sleeper Sofa by Another Kind among 10 new products on Dezeen Showroom appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/01/ak-sleeper-sofa-kind-products-furniture-seating-lighting-dezeen-showroom/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "how marek reichman brings right to slowness to aston martin in architecture",
+   "extract": "trading supercar velocity for stillness, marek reichman examines how aston martin bridges automotive and architecture across towers, subterranean sanctuaries, and forest retreats. The post how marek reichman brings right to slowness to aston martin in architecture appeared first on designboom | architecture & design magazine .",
+   "link": "https://www.designboom.com/architecture/marek-reichman-aston-martin-architecture/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "Casa Pouso das Castanheiras / Dimitri Buriti",
+   "extract": "Elevated on stilts in the middle of the Amazon rainforest, Pouso das Castanheiras House was built without masonry or cement. Riverine and naval construction techniques create a well-ventilated, lightweight home that is wide open to the forest.",
+   "link": "https://www.archdaily.com/1189433/casa-pouso-das-castanheiras-dimitri-buriti",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Photoshop",
+   "app": "Photoshop",
+   "title": "Camera Raw comme filtre dynamique",
+   "intro": "Corriger lumière et couleurs d'une photo de façon réversible.",
+   "steps": [
+    "Convertis le calque en objet dynamique",
+    "Filtre > Filtre Camera Raw",
+    "Règle exposition, hautes lumières, ombres ; valide"
+   ],
+   "shortcut": "",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/photoshop/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=woodwork"
+ ]
+}
