@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-03",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Architecture",
+   "title": "Architecture",
+   "creator": "Marie Bracquemond",
+   "year": "1878",
+   "medium": "black chalk on pale pink wove paper",
+   "image": "https://openaccess-cdn.clevelandart.org/2023.165/2023.165_web.jpg",
+   "link": "https://clevelandart.org/art/2023.165",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "Marie Bracquemond was among a few women artists within the Impressionist circle. After exhibiting at the Salon from a relatively young age, she married the printmaker Félix Bracquemond and met artists such as Claude Monet and Edgar Degas through his friendship with them. This drawing is one of several compositions related to Muses of the Arts , one of Bracquemond’s best known works, featuring personifications of various artforms—such as, here, architecture. The completed work was featured in the Exposition Universelle in 1878, while the related drawings, possibly including this one, were singled out for praise in the 1879 Impressionist group exhibition.",
+   "extractLink": "https://fr.wikipedia.org/wiki/Marie_Bracquemond",
+   "extractSrc": "Wikipédia (fr)"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Herzog &#038; de Meuron completes bluff-informed Memphis Art Museum",
+   "extract": "Herzog &#038; de Meuron has completed the Memphis Art Museum with a wide platform informed by the bluffs of the Mississippi River and clad in a slim, sandy brick The post Herzog & de Meuron completes bluff-informed Memphis Art Museum appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/02/herzog-de-meuron-the-memphis-art-museum-tennesseee/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "how design studios host image-heavy portfolios and large client files without slowdowns",
+   "extract": "to prevent slow loading times from undercutting a studio’s first client impression, design teams apply practical methods that keep image-heavy portfolios and large project files fast, secure, and reliable. The post how design studios host image-heavy portfolios and large client files without slowdowns appeared first on designboom | architecture & design magazine .",
+   "link": "https://www.designboom.com/readers/design-studios-image-heavy-portfolios-large-client-files-without-slowdowns-bluevps/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "MRCA Patio Apartment / Rodrigo Nuñez Arquitectos",
+   "extract": "The project is located in a former commercial space within a residential building constructed in 1950 in Madrid's Chamberí neighbourhood. For decades, the premises were occupied by a plumbing business.",
+   "link": "https://www.archdaily.com/1189489/mrca-patio-apartment-rodrigo-nunez-arquitectos",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Photoshop",
+   "app": "Photoshop",
+   "title": "Se déplacer sans changer d'outil",
+   "intro": "Naviguer dans un grand document sans perdre l'outil actif.",
+   "steps": [
+    "Maintiens Espace et glisse pour déplacer la vue",
+    "Ctrl/Cmd + Espace pour zoomer",
+    "Relâche : tu retrouves ton outil"
+   ],
+   "shortcut": "Espace",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/photoshop/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=architecture"
+ ]
+}
