@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-04",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Design · Mobilier",
+   "title": "Sideboard",
+   "creator": "Joseph Alexis Bailly",
+   "year": "c. 1855",
+   "medium": "walnut",
+   "image": "https://openaccess-cdn.clevelandart.org/1985.72/1985.72_web.jpg",
+   "link": "https://clevelandart.org/art/1985.72",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "Newly acquired wealth from railroad production, manufacturing, and an expanded economy produced a new elite class of Americans who looked abroad for sources of decoration to adorn their lives. Grand, baronial furniture, reminiscent of German hunting lodges or French castles, became popular during the mid 1800s among America’s wealthy. Elaborate displays of abundance were reflected in the carvings of flora, fauna, and freshly hunted game. The depictions of Native American hunters on this example, most likely made in Philadelphia, may have meant that this piece was displayed at one of the many international expositions that occurred during this period.",
+   "extractLink": "https://fr.wikipedia.org/wiki/Joseph_Alexis_Bailly",
+   "extractSrc": "Wikipédia (fr)"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Hanh Nguyen and Simon Sun design home in Vietnam for &quot;continuous reconfiguration&quot;",
+   "extract": "Angular white surfaces define this home for an artist and musician in Ho Chi Minh City, Vietnam, designed by architects Hanh Nguyen and Simon Sun. Named Evanescence, the home's design was based on the reinterpretation of what is known locally as a nhà ống or “tube house” – tall, skinny shophouses that are commonly found in […] The post Hanh Nguyen and Simon Sun design home in Vietnam for &quot;continuous…",
+   "link": "https://www.dezeen.com/2026/12/03/hanh-nguyen-simon-sun-ho-chi-minh-city-house-vietnam/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "twin steeply pitched roofs anchor studio 1408’s near-zero energy U House in romanian forest",
+   "extract": "a restrained palette of materials and colors keeps visual attention directed outward toward the surrounding landscape. The post twin steeply pitched roofs anchor studio 1408’s near-zero energy U House in romanian forest appeared first on designboom | architecture & design magazine .",
+   "link": "https://www.designboom.com/architecture/twin-steeply-pitched-roofs-anchor-studio-1408s-near-zero-energy-u-house-in-romanian-forest/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Photoshop",
+   "app": "Photoshop",
+   "title": "Calque de réglage + masque",
+   "intro": "Changer les couleurs sans abîmer l'image.",
+   "steps": [
+    "Calque > Nouveau calque de réglage (Courbes, Teinte/Saturation…)",
+    "Peins en noir sur le masque pour retirer l'effet localement",
+    "Baisse l'opacité pour doser"
+   ],
+   "shortcut": "",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/photoshop/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=furniture"
+ ]
+}
