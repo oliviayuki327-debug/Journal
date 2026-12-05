@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-05",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Métiers d’art · Céramique",
+   "title": "Black-Figure Dinos (Mixing Vessel): Warships (Int.); Heroic Scenes (Top)",
+   "creator": "Antimenes Painter",
+   "year": "c. 520–515 BCE",
+   "medium": "ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1971.46/1971.46_web.jpg",
+   "link": "https://clevelandart.org/art/1971.46",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "Designed for use at a symposium, or drinking party, this large dinos has a wide mouth allowing easy access to its contents—wine mixed with water (and sometimes other ingredients for flavoring). While drinking, symposiasts would often recite poetry and celebrate the mythological exploits of gods and heroes, perhaps prompted by the images painted on their pottery. Here, the vase-painter clearly anticipated such use; when the vessel was full, the ships painted on the inside of the rim would appear to sail across the “wine-dark sea” (to borrow a phrase found frequently in Homer’s Iliad and Odyssey ) . Other heroic scenes, including Herakles wrestling the Nemean lion and Theseus battling the Minotaur, appear on top of the rim, interspersed with chariots and anonymous combats.",
+   "extractLink": "https://en.wikipedia.org/wiki/Antimenes_Painter",
+   "extractSrc": "Wikipédia (en)"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Kengo Kuma’s pyramidal bathhouse opens on Copenhagen waterfront",
+   "extract": "The Kai Water Culture House, a pyramidal bathhouse by Japanese studio Kengo Kuma &#38; Associates, has reached completion on Copenhagen’s waterfront. Sat on a corner plot on the city’s artificial island of Christiansholm known locally as Papirøen, or Paper Island, the 5,800-square-metre aquatic centre contains 10 indoor and outdoor pools, alongside wellness facilities and cultural […] The post Kengo Kuma’s pyramidal…",
+   "link": "https://www.dezeen.com/2026/12/05/kengo-kuma-kai-water-culture-house-copenhagen-2/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "grotto baths brings brazilian modernism and austrian bathing rituals to miami’s wynwood",
+   "extract": "historic bathhouse architecture is reinterpreted through geometric tilework, sculptural arches, and a miami-inspired color palette. The post grotto baths brings brazilian modernism and austrian bathing rituals to miami’s wynwood appeared first on designboom | architecture & design magazine .",
+   "link": "https://www.designboom.com/architecture/grotto-baths-brazilian-modernism-miami-wynwood-bathhouse/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "Textual Architecture: Designing with Words in the Age of AI",
+   "extract": "In Invisible Cities , Italo Calvino constructs architectures that exist solely through words. Without relying on drawings, his descriptions evoke forms and atmospheres that take on different shapes in each reader's imagination, giving rise to as many interpretations as the human mind can conceive. Calvino reveals that writing does more than describe existing spaces; it can construct entirely new worlds.",
+   "link": "https://www.archdaily.com/1189018/textual-architecture-designing-with-words-in-the-age-of-ai",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Illustrator",
+   "app": "Illustrator",
+   "title": "Convertir le texte en contours",
+   "intro": "Évite les polices manquantes à l'envoi d'un fichier.",
+   "steps": [
+    "Sélectionne le texte",
+    "Texte > Vectoriser le texte (créer les contours)",
+    "Garde une copie éditable avant de le faire"
+   ],
+   "shortcut": "Maj + Ctrl/Cmd + O",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/illustrator/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=ceramic"
+ ]
+}
