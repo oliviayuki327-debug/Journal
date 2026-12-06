@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-06",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Métiers d’art · Verre",
+   "title": "Stained Glass Panel with Female Donor",
+   "creator": "",
+   "year": "c. 1480",
+   "medium": "pot metal, white glass with silver stain ",
+   "image": "https://openaccess-cdn.clevelandart.org/1919.1.2/1919.1.2_web.jpg",
+   "link": "https://clevelandart.org/art/1919.1.2",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "The origin of these stained glass panels is unknown. They depict a male and female donor, presumably husband and wife, who gaze upon a now-lost central panel. The object of their devotions was likely a crucified Christ or a standing figure of the Virgin Mary. The man, dressed in armor, and the woman, wearing a bejeweled and richly embroidered gown, are accompanied by their coats-of-arms (unidentified). They are undoubtedly members of an aristocratic elite who commissioned these windows, perhaps for a family chapel."
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Architecture for London introduces double-height living space into renovated London terrace",
+   "extract": "Local studio Architecture for London has renovated and extended a terraced home in Hammersmith, using a textured palette of concrete, terrazzo, marble and ash timber. The post Architecture for London introduces double-height living space into renovated London terrace appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/06/hammersmith-house-architecture-for-london/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "oscar-winning production designer patrice vermette on dune: part three, carlo scarpa, and ornithopters",
+   "extract": "a closer look at the practical sets, visual references, and intricate world-building behind denis villeneuve’s final instalment of the dune trilogy. The post oscar-winning production designer patrice vermette on dune: part three, carlo scarpa, and ornithopters appeared first on designboom | architecture & design magazine .",
+   "link": "https://www.designboom.com/design/oscar-winning-production-designer-patrice-vermette-dune-part-three/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "Designing for Maintenance: The Long Life of Buildings After Completion",
+   "extract": "Architectural photography often presents buildings shortly after completion, with clean surfaces and carefully composed views. These images rarely show the effects of weathering, repairs, and alterations that accumulate once a building is occupied. Joints begin to admit water, exposed surfaces weather, building services need replacement, and materials respond to repeated changes in temperature and moisture.…",
+   "link": "https://www.archdaily.com/1189001/designing-for-maintenance-the-long-life-of-buildings-after-completion",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Illustrator",
+   "app": "Illustrator",
+   "title": "Concepteur de formes",
+   "intro": "Fusionner ou soustraire des formes à la main, sans Pathfinder.",
+   "steps": [
+    "Sélectionne plusieurs formes",
+    "Active l'outil Concepteur de formes",
+    "Glisse pour fusionner ; Alt/Opt + clic sur une zone pour la soustraire"
+   ],
+   "shortcut": "Maj + M",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/illustrator/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=glass"
+ ]
+}
