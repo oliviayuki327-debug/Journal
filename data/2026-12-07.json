@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-07",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Métiers d’art · Textile",
+   "title": "Textile Fragment",
+   "creator": "",
+   "year": "c. 50–650 CE",
+   "medium": "cotton and camelid fiber",
+   "image": "https://openaccess-cdn.clevelandart.org/2007.2.4/2007.2.4_web.jpg",
+   "link": "https://clevelandart.org/art/2007.2.4",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "This fragment, one of several in the collection, is a rare survivor of catastrophic rains that destroyed much of the Moche textile legacy and may have helped to bring about the decline of Moche culture. It depicts a serpent and a snail beneath a hovering raptorial bird—perhaps a snail kite, a type of hawk named after its favored food. The size of the motifs implies that the original textile was large; a mantle (a shawl-like garment) or a hanging are among the possibilities."
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Meta&#039;s Muse Charm goes on sale as design team seeks to &quot;build trust in the model&quot;",
+   "extract": "To build a design around its AI platform, Muse, Meta recruited two former Apple design execs. Here, they detail the device's design and the importance of hardware in making AI mainstream. The post Meta&#039;s Muse Charm goes on sale as design team seeks to &quot;build trust in the model&quot; appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/07/metas-muse-charm-design-team-interview/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "notre-dame’s new stained-glass windows bring contemporary twist to the gothic cathedral",
+   "extract": "six vivid interpretations of pentecost bring together contemporary painting and the centuries-old craftsmanship of atelier simon-marq. The post notre-dame’s new stained-glass windows bring contemporary twist to the gothic cathedral appeared first on designboom | architecture & design magazine .",
+   "link": "https://www.designboom.com/art/claire-tabouret-notre-dame-new-stained-glass-windows-paris/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "House NM / CFDS Architecture",
+   "extract": "Casa NM, located in Penafiel , is a remarkable example of contemporary Portuguese architecture, designed by the CFDS Architecture team.",
+   "link": "https://www.archdaily.com/1032989/house-nm-cfds-architecture",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Illustrator",
+   "app": "Illustrator",
+   "title": "Plusieurs plans de travail et export",
+   "intro": "Un seul fichier pour plusieurs planches de projet.",
+   "steps": [
+    "Outil Plan de travail pour en ajouter",
+    "Fichier > Exporter > Exporter pour les écrans",
+    "Coche « Utiliser les plans de travail » pour exporter chacun"
+   ],
+   "shortcut": "Maj + O",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/illustrator/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=textile"
+ ]
+}
