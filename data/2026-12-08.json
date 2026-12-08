@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-08",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Graphisme",
+   "title": "Perched upon a Bust of Pallas",
+   "creator": "Édouard Manet",
+   "year": "1875",
+   "medium": "lithograph",
+   "image": "https://openaccess-cdn.clevelandart.org/1926.297/1926.297_web.jpg",
+   "link": "https://clevelandart.org/art/1926.297",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "Edouard Manet created this lithograph for his friend Stephane Mallarmé’s 1875 French translation of American writer Edgar Allan Poe’s classic poem “The Raven” (1845) about a man mourning his deceased love who is visited by a raven that repeatedly cries, “Nevermore.” Mallarmé’s edition is considered one of the first modern livres d’artistes —books created specifically as works of visual art. Manet created four full-page illustrations, including the scene in which the raven stares at the narrator from the top of the bust of the goddess Athena, and a raven head design used on the book’s cover and on its advertising poster.",
+   "extractLink": "https://fr.wikipedia.org/wiki/%C3%89douard_Manet",
+   "extractSrc": "Wikipédia (fr)"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Dezeen selects 12 innovative designs from Design Miami 2026",
+   "extract": "From steel structures and wheels affixed to classic plastic chairs to finely crafted sculptural furniture, Design Miami 2026 offered a glimpse of the US's collectible design scene. The post Dezeen selects 12 innovative designs from Design Miami 2026 appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/08/dezeen-selects-12-designs-from-design-miami-2026/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "rolls-royce black badge spectre airspeed honors supersonic flight record",
+   "extract": "previewed in goodwood, the rolls-royce black badge spectre airspeed is a 24-car tribute to peter twiss’s 1956 supersonic flight record. The post rolls-royce black badge spectre airspeed honors supersonic flight record appeared first on designboom | architecture & design magazine .",
+   "link": "https://www.designboom.com/technology/rolls-royce-black-badge-spectre-airspeed-preview/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "What Mattered in Architecture in 2026? 8 Defining Shifts as Seen by ArchDaily",
+   "extract": "We began 2026 with An Architecture of Care as our overarching editorial direction. Initially defined as \"an approach anchored in context, community, memory, and ecology,\" care became the lens through which we read the year. Through 4,000 published projects, 12 Monthly Topics, international events, and conversations across the discipline, we examined what care meant in practice and how architectural decisions carry…",
+   "link": "https://www.archdaily.com/1189886/what-mattered-in-architecture-in-2026-8-defining-shifts-as-seen-by-archdaily",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Illustrator",
+   "app": "Illustrator",
+   "title": "Aligner sur un objet clé",
+   "intro": "Aligner des éléments sur une référence précise.",
+   "steps": [
+    "Sélectionne tous les objets",
+    "Clique une fois sur celui qui doit rester fixe (contour épais)",
+    "Utilise le panneau Alignement"
+   ],
+   "shortcut": "",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/illustrator/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=poster"
+ ]
+}
