@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-09",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Métiers d’art · Métal",
+   "title": "Footed Platter with Design of Mythical Beasts amid Grapevines",
+   "creator": "",
+   "year": "700s",
+   "medium": "silver with gilt, incised, and chased decoration",
+   "image": "https://openaccess-cdn.clevelandart.org/1972.39/1972.39_web.jpg",
+   "link": "https://clevelandart.org/art/1972.39",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "Precious Sassanian and Central Asian metalwork had been imported to China as early as the 4th and 5th centuries as a result of wars and prosperous trade along the Silk Road. With the influx of foreign metalworkers to cosmopolitan Tang China, the techniques of sheet metalworking were introduced to the Chinese. This silver vessel demonstrates the effects of such east-west exchanges along the Silk Road. Its decoration with intricate gilt, incised and chased designs against a ring-punched ground is of a particularly high standard."
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Dialog wraps Vancouver building in mass-timber exoskeleton",
+   "extract": "Dialog has chosen a honeycomb pattern for a building called The Hive in Vancouver, Canada, which it says is the \"tallest timber seismic-force-resisting building in North America\". The post Dialog wraps Vancouver building in mass-timber exoskeleton appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/09/dialog-the-hive-vancouver-mass-timber-exoskeleton/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "from underground movements to global culture: the influence of street culture",
+   "extract": "from new york subway graffiti and british sound systems to feminist printmaking and political imagery, creative movements travel across borders and generations, transforming the way communities express themselves and occupy public space. The post from underground movements to global culture: the influence of street culture appeared first on designboom | architecture & design magazine .",
+   "link": "https://www.designboom.com/art/underground-movements-global-culture-influence-street-culture-saatchi-gallery-london/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "University of Pretoria - Akanyang / Two Five Five Architects",
+   "extract": "At its heart, Akanyang is a social learning environment where students can gather to learn in new and interactive ways. Located on the Hatfield Campus of the University of Pretoria , Akanyang provides a safe space for students. The building emphasises the Universities contemporary approach to education. Akanyang solves the need of the university's growing demand for socially interactive learning environments, by…",
+   "link": "https://www.archdaily.com/960965/university-of-pretoria-akanyang-two-five-five-architects",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Illustrator",
+   "app": "Illustrator",
+   "title": "Recolorier l'illustration",
+   "intro": "Changer toute une palette en une fois.",
+   "steps": [
+    "Sélectionne l'illustration",
+    "Sélection > Modifier les couleurs > Recolorier l'illustration",
+    "Déplace les points de la roue ou change de nuancier"
+   ],
+   "shortcut": "",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/illustrator/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=metalwork"
+ ]
+}
