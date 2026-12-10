@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-10",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Architecture · Dessin",
+   "title": "Roman Ruins, Villa Pamfili",
+   "creator": "Hubert Robert",
+   "year": "1774",
+   "medium": "Pen and black ink and watercolor with black chalk underdrawing and heightened with white gouache on cream laid paper",
+   "image": "https://openaccess-cdn.clevelandart.org/1951.485/1951.485_web.jpg",
+   "link": "https://clevelandart.org/art/1951.485",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "While living in Italy, Robert developed a fondness for classical architecture, making countless drawings that served as the basis for paintings and prints for decades after he returned to Paris. Denis Diderot (1713–1784), a French philosopher and art critic, nicknamed the artist “Robert of Ruins” due to Robert’s enduring interest in the subject. A quaint commentary on the passage of time, this drawing portrays the activities of contemporary life among the weathered remains of an ancient Roman building. Despite the traditional title of the drawing, there is no evidence that such ruins ever existed at the Villa Pamphili. The towering columns supporting a decorative frieze may instead derive from the Roman Forum’s Temple of Saturn.",
+   "extractLink": "https://fr.wikipedia.org/wiki/Hubert_Robert",
+   "extractSrc": "Wikipédia (fr)"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Frank Gehry&#039;s Guggenheim Abu Dhabi opens to the public",
+   "extract": "The highly anticipated Guggenheim Abu Dhabi, Frank Gehry's last major museum, is opening to the public tomorrow on Saadiyat Island. The post Frank Gehry&#039;s Guggenheim Abu Dhabi opens to the public appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "time as a material: artists exploring duration, repetition, light, and movement",
+   "extract": "from year-long performances and accumulating gestures to kinetic sculptures and responsive light environments, artists and designers explore what happens when the passage of time becomes part of the creative process. The post time as a material: artists exploring duration, repetition, light, and movement appeared first on designboom | architecture & design magazine .",
+   "link": "https://www.designboom.com/art/time-material-artists-duration-light-movement/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "Casa Shalva / Arquitectura Mixta",
+   "extract": "Inspired by the architectural heritage of the old Yucatecan haciendas, Casa Shalva reinterprets their monolithic character, sculptural forms, and timeless materiality through a contemporary architectural language. Defined by curved walls, generous arches, and continuous surfaces, the house establishes a dialogue between its built environment, the surrounding jungle, and the changing nature of its materials.",
+   "link": "https://www.archdaily.com/1189848/casa-shalva-arquitectura-mixta",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Illustrator",
+   "app": "Illustrator",
+   "title": "Vectoriser un croquis",
+   "intro": "Transformer un dessin scanné en tracé modifiable.",
+   "steps": [
+    "Place l'image puis ouvre Fenêtre > Vectorisation de l'image",
+    "Choisis un préréglage (Croquis ou Noir et blanc)",
+    "Clique sur Développer pour obtenir des tracés"
+   ],
+   "shortcut": "",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/illustrator/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=drawing%20architecture"
+ ]
+}
