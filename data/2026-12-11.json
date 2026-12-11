@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-11",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Objets · Bijou",
+   "title": "Pendant: Crocodile",
+   "creator": "",
+   "year": "1930 or earlier",
+   "medium": "Gold",
+   "image": "https://openaccess-cdn.clevelandart.org/1952.265/1952.265_web.jpg",
+   "link": "https://clevelandart.org/art/1952.265",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "This pendant was cast in gold using the lost-wax method. Gold objects are the only Baule art forms associated with ancestor spirits. Pendants can have many uses. Usually hidden in pots or suitcases, gold adornments can be displayed on important occasions such as funerals. They can be laid out around the corpse before burial. A widow will wear them on a chain around her neck or attached to her hair at the ceremony signaling the end of mourning."
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Habitats begin to grow on Reefline&#039;s sunken sculptures in Miami",
+   "extract": "Miami's underwater sculpture park Reefline has showcased marine-grade concrete pouring for its next underwater installation, a giant whale heart as the project begins to show signs of life. The post Habitats begin to grow on Reefline&#039;s sunken sculptures in Miami appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/11/reefline-underwater-sculpture-habitats-miami-art-week-2026/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "perforated terracotta wraps bechu &#038; associés’ vertical university campus in senegal",
+   "extract": "bechu &#038; associés draws on senegalese village layouts and passive cooling methods for this nine-story baobab university campus in dakar. The post perforated terracotta wraps bechu &#038; associés’ vertical university campus in senegal appeared first on designboom | architecture & design magazine .",
+   "link": "https://www.designboom.com/architecture/perforated-terracotta-bechu-associes-university-campus-senegal-dakar-baobab/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "Refugio Calfuco / Tomás de Iruarrizaga",
+   "extract": "This small refuge of about 50 m² is located near Valdivia , on the Pacific coast. It sits in the middle of the dense and humid Valdivian rainforest. The client wanted a small cabin to spend holidays, and the main challenge was to reinterpret the deeply rooted concept of the traditional cabin.",
+   "link": "https://www.archdaily.com/1032188/refugio-calfuco-tomas-de-iruarrizaga",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Illustrator",
+   "app": "Illustrator",
+   "title": "Outil Largeur",
+   "intro": "Faire varier l'épaisseur d'un trait, comme à la plume.",
+   "steps": [
+    "Trace un contour",
+    "Choisis l'outil Largeur",
+    "Tire sur le tracé pour élargir ou affiner à l'endroit voulu"
+   ],
+   "shortcut": "Maj + W",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/illustrator/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=jewelry"
+ ]
+}
