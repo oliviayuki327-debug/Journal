@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-12",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Métiers d’art · Bois",
+   "title": "Drawer for Cabinet",
+   "creator": "André-Charles Boulle",
+   "year": "c. 1690",
+   "medium": "ebony, marquetry in metal and tortoiseshell",
+   "image": "https://openaccess-cdn.clevelandart.org/1949.539.n/1949.539.n_web.jpg",
+   "link": "https://clevelandart.org/art/1949.539.n",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "Appointed cabinetmaker to King Louis XIV in 1672, André-Charles Boulle became a master of furniture making in France during the late 1600s until his death in 1732. Known primarily for his use of marquetry, in which metal patterns are inlaid into tortoiseshell then applied within the veneered surface of the furniture, Boulle established a level of quality and craftsmanship few others could achieve. As a result, his work found favor at the royal court and among other aristocrats and diplomats eager to impress the king. The inclusion of a medallion depicting Louis XIV within the bronze decoration of this chest would have identified the owner with the royal court. Often exhibiting stout architectural proportions with elegant groups of inlaid motifs such as the parrot on the central panel of this chest, Boulle’s designs are an example of the intellectual fashion for contrasting ideas, materials, and motifs.",
+   "extractLink": "https://fr.wikipedia.org/wiki/Andr%C3%A9-Charles_Boulle",
+   "extractSrc": "Wikipédia (fr)"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Mid-century Japanese design informs Oscuro Ramen in Mexico City",
+   "extract": "Dark wood panelling wraps an enfilade of dining spaces inside this Mexico City ramen restaurant, designed by local studio García de Alba + Ponce Arquitectos. The post Mid-century Japanese design informs Oscuro Ramen in Mexico City appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/12/oscuro-ramen-restaurant-mexico-city-garcia-de-alba-ponce-arquitectos/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "what if we designed transportation around the journey, not the destination?",
+   "extract": "night trains, bicycle bridges and long-distance cycling routes suggest a different approach to mobility, one that considers the experience of moving through the world as important as reaching a destination. The post what if we designed transportation around the journey, not the destination? appeared first on designboom | architecture & design magazine .",
+   "link": "https://www.designboom.com/design/transportation-design-journey-destination-trains-airplanes/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "YM House / Leo Romano",
+   "extract": "Vertical louvers, a vegetated roof, and a translucent volume organize a house that filters the street and opens entirely to the garden. YM House is located in a gated residential community in Goiânia. The project responds to a recurring challenge in Brazilian residential architecture: ensuring privacy from the street without sacrificing light, landscape, and the connection with the outdoors. Leo Romano's response…",
+   "link": "https://www.archdaily.com/1189731/ym-house-leo-romano",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Illustrator",
+   "app": "Illustrator",
+   "title": "Repères commentés",
+   "intro": "Les repères intelligents affichent alignements et distances en direct.",
+   "steps": [
+    "Active-les avec le raccourci",
+    "Déplace un objet près d'un autre",
+    "Suis les indications pour caler précisément"
+   ],
+   "shortcut": "Ctrl/Cmd + U",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/illustrator/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=woodwork"
+ ]
+}
