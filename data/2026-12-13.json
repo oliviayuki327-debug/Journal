@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-13",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Architecture",
+   "title": "Frieze with Dancer and Musicians",
+   "creator": "",
+   "year": "c. 973",
+   "medium": "sandstone",
+   "image": "https://openaccess-cdn.clevelandart.org/1969.34/1969.34_web.jpg",
+   "link": "https://clevelandart.org/art/1969.34",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "A dancer, who strikes a pose in the center, is accompanied by a full orchestra of musicians in lively variegated poses. At the far left, a woman plays the cymbals, her mouth open in song. Twisting turning postures of figures wrought in high relief with little background space behind them are characteristics of Indian sculpture from the medieval period. Music and dance were important components of devotional temple activities; they were considered as pleasing to the divinity and attractive for devotees as the works of sculpture and architecture."
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Grey-green walls and wood accents add warmth to concrete hotel in Mexico by Espacio 18 Arquitectura",
+   "extract": "Mexican studio Espacio 18 Arquitectura has completed a concrete hotel in Oaxaca state, which is made up of four lime-coated blocks built around courtyards and a pool. The post Grey-green walls and wood accents add warmth to concrete hotel in Mexico by Espacio 18 Arquitectura appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/13/damajuana-hotel-espacio-18-oaxaca/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "how the guggenheim abu dhabi rises to meet the scale of contemporary art",
+   "extract": "as museums grow increasingly cavernous, artists face new questions about scale, reproducibility, and the relationship between art and architecture. The post how the guggenheim abu dhabi rises to meet the scale of contemporary art appeared first on designboom | architecture & design magazine .",
+   "link": "https://www.designboom.com/art/iguggenheim-abu-dhabi-rises-scale-contemporary-art/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "Varda Apartment / Esquadra Arquitetos",
+   "extract": "Located in Asa Sul, Brasília, a 131-square-meter apartment was redesigned by Esquadra Arquitetos. Named Varda as a tribute to the French-Belgian filmmaker Agnès Varda, the project stems from the clients' connection to the audiovisual arts, unfolding as a narrative: each room reinforces this bond, from the home office to the living room that doubles as a projection room.",
+   "link": "https://www.archdaily.com/1189824/varda-apartment-esquadra-arquitetos",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Photoshop",
+   "app": "Photoshop",
+   "title": "Sélectionner le sujet en un clic",
+   "intro": "Détourer une façade, un objet ou une personne sans outil manuel.",
+   "steps": [
+    "Menu Sélection > Sujet",
+    "Affine avec Sélectionner et masquer si les bords sont durs",
+    "Ajoute un masque de calque plutôt que de supprimer le fond"
+   ],
+   "shortcut": "",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/photoshop/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=architecture"
+ ]
+}
