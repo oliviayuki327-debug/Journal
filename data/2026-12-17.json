@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-17",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Métiers d’art · Textile",
+   "title": "Mandaya textile (composite dagmay)",
+   "creator": "",
+   "year": "c. early 1900s",
+   "medium": "plain weave hemp, dyed",
+   "image": "https://openaccess-cdn.clevelandart.org/1917.747/1917.747_web.jpg",
+   "link": "https://clevelandart.org/art/1917.747",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "This textile strikingly fuses two different weaving traditions and materials: abacá ikat ( dagmay ) for the patterned sections, and commercially or locally dyed cotton for the plain-weave intervals. This combination is an inventive Mandaya solution for creating a cloth that retains ritual meaning through its abacá ikat components, while achieving comfort, flexibility, and drape through the inclusion of cotton."
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Barcelona Pavilion transformed into ghostly glass labyrinth in installation by Ciro Najle and Josep Ferrando",
+   "extract": "Architects Ciro Najle and Josep Ferrando have installed 343 panels of laminated glass inside the iconic Barcelona Pavilion by Ludwig Mies van der Rohe and Lilly Reich, turning it into an iridescent maze. The post Barcelona Pavilion transformed into ghostly glass labyrinth in installation by Ciro Najle and Josep Ferrando appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/17/barcelona-pavilion-labyrinth-ciro-najle-josep-ferrando/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "designboom readers mark 2026: meet the technology winners voted by our community",
+   "extract": "after two weeks of public voting, the designboom community has chosen the technology winners of the inaugural designboom readers mark 2026. The post designboom readers mark 2026: meet the technology winners voted by our community appeared first on designboom | architecture & design magazine .",
+   "link": "https://www.designboom.com/technology/designboom-readers-mark-2026-technology-winners/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "Ban Long School / 1+1>2 Architects",
+   "extract": "Perched on the summit of the Pha Đin Pass, where mist lingers year-round, Ban Long School serves 89 Hmong kindergarten and primary school children. The new building houses four classrooms, a kitchen, a staff room, and en-suite sanitary facilities. It is a gift from VNHelp and the Vincent & Melanie Nguyen Family, supporting the children as they take their first steps towards a brighter future.",
+   "link": "https://www.archdaily.com/1190284/ban-long-school-1-plus-1-2-architects",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Photoshop",
+   "app": "Photoshop",
+   "title": "Remplir selon le contenu",
+   "intro": "Supprimer un élément gênant sur une photo de site.",
+   "steps": [
+    "Sélectionne l'élément au lasso",
+    "Ouvre la boîte Remplir et choisis « Contenu pris en compte »",
+    "Valide, puis retouche les raccords au tampon si besoin"
+   ],
+   "shortcut": "Maj + F5",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/photoshop/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=textile"
+ ]
+}
