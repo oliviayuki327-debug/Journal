@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-18",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Graphisme",
+   "title": "Yvette Guilbert",
+   "creator": "Henri de Toulouse-Lautrec",
+   "year": "c. 1894",
+   "medium": "black crayon",
+   "image": "https://openaccess-cdn.clevelandart.org/1950.455/1950.455_web.jpg",
+   "link": "https://clevelandart.org/art/1950.455",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "This drawing depicts Yvette Guilbert, a popular Parisian cabaret performer who was the subject of numerous prints, posters, drawings, and paintings by Henri de Toulouse-Lautrec. Here, Lautrec began to work out the composition of a poster that Guilbert commissioned from him to publicize her upcoming season at Les Ambassadeurs, a popular night club. A more finished study is part of the collection of the Musée Toulouse-Lautrec in Albi, France, but the poster itself was never realized after Guilbert rejected the design as unflattering.",
+   "extractLink": "https://fr.wikipedia.org/wiki/Henri_de_Toulouse-Lautrec",
+   "extractSrc": "Wikipédia (fr)"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Can the Guggenheim Abu Dhabi repeat the Bilbao effect?",
+   "extract": "The long-awaited Guggenheim Abu Dhabi is here, but has it arrived too late? And, is GTA VI a Trojan horse advert for investment in public transport? The post Can the Guggenheim Abu Dhabi repeat the Bilbao effect? appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/18/guggenheim-abu-dhabi-gta-vi-dezeen-weekly/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "designboom readers mark 2026: meet the art winners voted by our community",
+   "extract": "the designboom community voted for their favorites among nine art nominees, all shared by our readers and published over the past year. The post designboom readers mark 2026: meet the art winners voted by our community appeared first on designboom | architecture & design magazine .",
+   "link": "https://www.designboom.com/art/designboom-readers-mark-2026-art-winners/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "MVRDV and Y.C. Hsu Architect & Associates Complete Photovoltaic Building for Clean Energy Harvesting in Taiwan",
+   "extract": "MVRDV and Y.C. Hsu Architect & Associates have completed the construction of Sun Rock, a built manifesto of Taiwan's planned transition to green energy , located at the Changhua Coastal Industrial Park. The building was designed for Taipower, the country's government-owned power company, and integrates offices, a maintenance workshop, and storage spaces. Its main purpose is to store and maintain sustainable energy…",
+   "link": "https://www.archdaily.com/1190545/mvrdv-and-yc-hsu-architect-and-associates-complete-photovoltaic-building-for-clean-energy-harvesting-in-taiwan",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Photoshop",
+   "app": "Photoshop",
+   "title": "Camera Raw comme filtre dynamique",
+   "intro": "Corriger lumière et couleurs d'une photo de façon réversible.",
+   "steps": [
+    "Convertis le calque en objet dynamique",
+    "Filtre > Filtre Camera Raw",
+    "Règle exposition, hautes lumières, ombres ; valide"
+   ],
+   "shortcut": "",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/photoshop/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=poster"
+ ]
+}
