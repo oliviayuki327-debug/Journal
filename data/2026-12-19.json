@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-19",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Métiers d’art · Métal",
+   "title": "The Wade Cup with Animated Script",
+   "creator": "",
+   "year": "1200–1221",
+   "medium": "brass inlaid with silver",
+   "image": "https://openaccess-cdn.clevelandart.org/1944.485/1944.485_web.jpg",
+   "link": "https://clevelandart.org/art/1944.485",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "The highlight of the cup’s decoration is the inscription around the rim, which you see on the walls around you, with letters composed of human figures, animals, and birds. This is known as animated script and it developed in northeast Iran or Afghanistan during the mid-1100s and migrated westward. The inscription on the rim of the Wade Cup is the pinnacle of this form of script with its full-figure animation. The body of the cup is covered with interlacing bands of compartments containing tiny figures of humans and animals. These represent the 12 signs of the zodiac from astrology, the practice of interpreting the influence of planets and stars on earthly affairs. Astrology began in Mesopotamia, was adopted by the Greeks, and then absorbed into medieval Islamic culture through translations of Greek texts."
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "The top 10 home interiors of 2026",
+   "extract": "From Sabine Marcelis's loft apartment to a 19th-century sailor's house, we've rounded up our 10 best home interiors from 2026. The post The top 10 home interiors of 2026 appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/19/top-home-interiors-2026-review/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "CAN reimagines london terraced home through brazilian modernism and industrial metalwork",
+   "extract": "pairing raw concrete, brick, and microcement with saturated kitchen cabinetry and handmade glazed tiles, house tropicália bridges two levels of a south london house via a rear extension and curved patio. The post CAN reimagines london terraced home through brazilian modernism and industrial metalwork appeared first on designboom .",
+   "link": "https://www.designboom.com/architecture/can-london-terraced-home-brazilian-modernism-industrial-metalwork-house-tropicalia/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "Gran Colombiano Park / DARP - De Arquitectura y Paisaje",
+   "extract": "The Gran Colombiano Park is a heritage-listed site comprising four Assets of Cultural Interest (BIC) of national significance, the highest level of preservation established by the Ministry of Culture. It is located less than two kilometers from the Colombian-Venezuelan border, an area of social, political, and environmental tensions that calls for actions of reconciliation.",
+   "link": "https://www.archdaily.com/997454/gran-colombiano-park-darp-de-arquitectura-y-paisaje",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Photoshop",
+   "app": "Photoshop",
+   "title": "Se déplacer sans changer d'outil",
+   "intro": "Naviguer dans un grand document sans perdre l'outil actif.",
+   "steps": [
+    "Maintiens Espace et glisse pour déplacer la vue",
+    "Ctrl/Cmd + Espace pour zoomer",
+    "Relâche : tu retrouves ton outil"
+   ],
+   "shortcut": "Espace",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/photoshop/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=metalwork"
+ ]
+}
