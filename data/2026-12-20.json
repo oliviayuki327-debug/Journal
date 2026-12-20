@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-20",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Architecture · Dessin",
+   "title": "A Draped Female Figure (possibly an Amazon) and Architectural Studies (verso)",
+   "creator": "Correggio",
+   "year": "c. 1525",
+   "medium": "red chalk",
+   "image": "https://openaccess-cdn.clevelandart.org/2001.97.b/2001.97.b_web.jpg",
+   "link": "https://clevelandart.org/art/2001.97.b",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "In this chalk study of a lone, fallen soldier, the brown ink inscription at the bottom of the sheet indicates that at one time it was believed to be by Raphael. However, it is now attributed to Correggio based on the sensuous drawing style that focuses attention on some details, like the soldier’s leg and foot, while other contours are barely sketched and shaded. The back, or verso, of the sheet presents quick sketches of classical-style architecture and a woman with a quiver of arrows on her back; she may be an Amazon, one of a race of warrior women skilled in archery, or Diana, goddess of the hunt.",
+   "extractLink": "https://fr.wikipedia.org/wiki/Correggio",
+   "extractSrc": "Wikipédia (fr)"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "The top 10 houses of 2026",
+   "extract": "Next in our review of 2026, feast your eyes on our roundup of the most remarkable houses published on Dezeen this year. The post The top 10 houses of 2026 appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/20/top-houses-2026/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "two corner-hinged doors shift configuration of brushed-aluminum and steel cabinet",
+   "extract": "built from brushed aluminum and polished stainless steel, the d=I cabinet uses corner-joined pivoting doors to alter its storage configuration along a shared axis. The post two corner-hinged doors shift configuration of brushed-aluminum and steel cabinet appeared first on designboom .",
+   "link": "https://www.designboom.com/design/two-corner-hinged-doors-configuration-brushed-aluminum-steel-cabinet-d-i-georgi-djongarski/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "Alkhalili Concrete house / Studio Hilal Zarzour",
+   "extract": "Set within the mountains of Muscat , the villa draws inspiration from the spatial organization of old Omani towns. Seven separate structures, positioned at different orientations and connected by bridges, gather around a central courtyard. The arrangement balances shared family spaces with private retreats, while framing uninterrupted views towards the sea. Its massing responds to the mountainous setting, giving the…",
+   "link": "https://www.archdaily.com/1189536/alkhalili-concrete-house-studio-hilal-zarzour",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Photoshop",
+   "app": "Photoshop",
+   "title": "Calque de réglage + masque",
+   "intro": "Changer les couleurs sans abîmer l'image.",
+   "steps": [
+    "Calque > Nouveau calque de réglage (Courbes, Teinte/Saturation…)",
+    "Peins en noir sur le masque pour retirer l'effet localement",
+    "Baisse l'opacité pour doser"
+   ],
+   "shortcut": "",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/photoshop/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=drawing%20architecture"
+ ]
+}
