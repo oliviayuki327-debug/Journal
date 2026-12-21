@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-21",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Objets · Bijou",
+   "title": "Earring with Four-Armed Vishnu Riding Garuda with Nagas (serpent divinities)",
+   "creator": "",
+   "year": "1600s or 1700s",
+   "medium": "repousse gold with pearls",
+   "image": "https://openaccess-cdn.clevelandart.org/1915.346.2/1915.346.2_web.jpg",
+   "link": "https://clevelandart.org/art/1915.346.2",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "In Nepal, sculptures of deities were adorned with jewelry larger than pieces made for human beings. This pair of earrings features the Hindu god Vishnu seated cross-legged riding his mount the man-eagle Garuda. Garuda's arms are outstretched, grabbing the tails of serpents whose braided bodies snake up both sides of each earring. His wings drape like a cape behind him, and his talons clutch his crescent moon perch. Serpent hoods rise up behind Vishnu like a canopy."
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Steel-clad home in Melbourne deliberately &quot;gives little to the street&quot;",
+   "extract": "A corrugated metal facade encloses this pared-back family home in Melbourne, designed by New York studio Sorenson Office and Partners and local practice WithWarmth Studio. The post Steel-clad home in Melbourne deliberately &quot;gives little to the street&quot; appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/21/eureka-sorenson-office-withwarmth-studio/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "designboom readers mark 2026: meet the design winners voted by our community",
+   "extract": "two lamps and a sofa make up this year's winners, each starting from its material. The post designboom readers mark 2026: meet the design winners voted by our community appeared first on designboom .",
+   "link": "https://www.designboom.com/design/designboom-readers-mark-2026-design-winners/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "Awai no Ya House / Nobuyasu Hattori + Shota Koga",
+   "extract": "Awai no Ya is a timber house located in Mitake , Gifu, Japan, on the edge of a residential neighborhood with an existing woodland extending to the north. Rather than dividing the interior into a conventional collection of enclosed rooms, the house was conceived as a continuous domestic landscape beneath a single square roof. A low central floor is surrounded by raised platforms on all four sides, allowing…",
+   "link": "https://www.archdaily.com/1190372/awai-no-ya-house-nobuyasu-hattori-plus-shota-koga",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Illustrator",
+   "app": "Illustrator",
+   "title": "Convertir le texte en contours",
+   "intro": "Évite les polices manquantes à l'envoi d'un fichier.",
+   "steps": [
+    "Sélectionne le texte",
+    "Texte > Vectoriser le texte (créer les contours)",
+    "Garde une copie éditable avant de le faire"
+   ],
+   "shortcut": "Maj + Ctrl/Cmd + O",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/illustrator/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=jewelry"
+ ]
+}
