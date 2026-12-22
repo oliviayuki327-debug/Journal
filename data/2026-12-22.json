@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-22",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Métiers d’art · Bois",
+   "title": "Fire Screen",
+   "creator": "Herter Brothers",
+   "year": "c. 1878–80",
+   "medium": "gilded wood, painted and gilded wood panels, brocaded silk, embossed paper",
+   "image": "https://openaccess-cdn.clevelandart.org/1997.58/1997.58_web.jpg",
+   "link": "https://clevelandart.org/art/1997.58",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "During the 1870s the New York firm of Herter Brothers produced some of the most sophisticated and technically refined furniture made anywhere in the world at that date. Although the firm is known to have made a considerable quantity of gilded furniture, this fire screen is one of only a few examples to survive in good condition. The painted and gilded embossed panel of birds and flowers was likely made in Japan.",
+   "extractLink": "https://en.wikipedia.org/wiki/Herter_Brothers",
+   "extractSrc": "Wikipédia (en)"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Kapsimalis Architects converts old tomato-processing factory into winery",
+   "extract": "Architecture studio Kapsimalis Architects has converted an abandoned 20th-century tomato-processing factory into Santo 1911, a wine-tasting space, ageing cellar and cultural hub on the Greek island of Santorini. The post Kapsimalis Architects converts old tomato-processing factory into winery appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/22/kapsimalis-architects-santo-1911/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "designboom readers mark 2026: meet the architecture winners voted by our community",
+   "extract": "the architecture winners close our announcements of the inaugural designboom readers mark 2026. The post designboom readers mark 2026: meet the architecture winners voted by our community appeared first on designboom .",
+   "link": "https://www.designboom.com/architecture/designboom-readers-mark-2026-architecture-winners/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "Bather’s Cabin / Built Works",
+   "extract": "Bather's Cabin is a woodland retreat for two at Great Park Farm in East Sussex. Built Works designed the cabin for Architects Holiday around the experience of bathing. Within a small footprint, the project makes room for two distinct experiences of the forest: a sheltered room looking out between the trunks and an open bathing garden in the canopy.",
+   "link": "https://www.archdaily.com/1190017/bathers-cabin-built-works",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Illustrator",
+   "app": "Illustrator",
+   "title": "Concepteur de formes",
+   "intro": "Fusionner ou soustraire des formes à la main, sans Pathfinder.",
+   "steps": [
+    "Sélectionne plusieurs formes",
+    "Active l'outil Concepteur de formes",
+    "Glisse pour fusionner ; Alt/Opt + clic sur une zone pour la soustraire"
+   ],
+   "shortcut": "Maj + M",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/illustrator/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=woodwork"
+ ]
+}
