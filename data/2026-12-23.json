@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-23",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Architecture",
+   "title": "Door Knocker from the Isaac Gillet House, Painesville, Ohio",
+   "creator": "Jonathan Goldsmith",
+   "year": "c. 1840",
+   "medium": "brass",
+   "image": "https://openaccess-cdn.clevelandart.org/1964.33/1964.33_web.jpg",
+   "link": "https://clevelandart.org/art/1964.33",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "This elaborate doorway originally came from a house designed and built by Jonathan Goldsmith, one of the most celebrated early architects of Northeastern Ohio. Goldsmith, who was born in Connecticut and trained in Massachusetts, came to the area around 1802 and brought with him a knowledge of the prevailing classical styles in architecture and decoration. This doorway formed the most decorative element of the front of the Isaac Gillet House and features elements of both Greek (boldly carved acanthus leaves and swags) and Roman (tall, thin columns and flat window tracery) architecture.",
+   "extractLink": "https://en.wikipedia.org/wiki/Jonathan_Goldsmith",
+   "extractSrc": "Wikipédia (en)"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Sebastian Ferrão celebrates structural timber in self-built London home",
+   "extract": "Architect and carpenter Sebastian Ferrão has constructed his own house on an infill site in London, exposing its cross-laminated timber structure to create warm-toned interiors. The post Sebastian Ferrão celebrates structural timber in self-built London home appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/23/wood-house-sebastian-ferrao/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "designboom listens: the festive soundtrack from our favorite holiday films",
+   "extract": "the designboom team shares the christmas songs and movie soundtracks that bring back memories, inspire traditions, and make the festive season feel special. The post designboom listens: the festive soundtrack from our favorite holiday films appeared first on designboom .",
+   "link": "https://www.designboom.com/design/designboom-listens-festive-soundtrack-favorite-holiday-films/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "Snøhetta and Batlleiroig to Design Liceu Mar Opera Venue and Public Space on Barcelona's Waterfront",
+   "extract": "A multidisciplinary team led by Snøhetta and Batlleiroig has been selected to design Liceu Mar, a new cultural venue for the Gran Teatre del Liceu, Barcelona's historic opera house . Located on the Moll d'Espanya in Port Vell, close to the city's historic center, the project covers a total development area of 46,000 square meters and combines a cultural building with the transformation of its urban surroundings.…",
+   "link": "https://www.archdaily.com/1190751/snohetta-and-batlleiroig-to-design-liceu-mar-opera-venue-and-public-space-on-barcelonas-waterfront",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Illustrator",
+   "app": "Illustrator",
+   "title": "Plusieurs plans de travail et export",
+   "intro": "Un seul fichier pour plusieurs planches de projet.",
+   "steps": [
+    "Outil Plan de travail pour en ajouter",
+    "Fichier > Exporter > Exporter pour les écrans",
+    "Coche « Utiliser les plans de travail » pour exporter chacun"
+   ],
+   "shortcut": "Maj + O",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/illustrator/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=architecture"
+ ]
+}
