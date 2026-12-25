@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-25",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Métiers d’art · Céramique",
+   "title": "Red-Figure Column Krater (Mixing Vessel): Komos (Revel)",
+   "creator": "Pig Painter",
+   "year": "c. 470–460 BCE",
+   "medium": "ceramic",
+   "image": "https://openaccess-cdn.clevelandart.org/1926.549/1926.549_web.jpg",
+   "link": "https://clevelandart.org/art/1926.549",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "Used for mixing wine and water at a symposium (drinking party), this vase bears images of komasts , or revelers, potentially mirroring the actions of its users. The three bearded men on side A stand out for their earrings, long drapery, and Eastern-style headdresses, and for the parasol held by one. Similar features have been noticed on numerous other red-figure vases, now called “Anakreontic” by scholars. This name refers to Anakreon, a 6th-century BC lyric poet from East Greece sometimes credited with inventing the barbitos , the long-stringed lyre played by the central figure on side A. The youths on side B, one draped, two nude and dancing, are less unusual."
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Merry Christmas from Dezeen!",
+   "extract": "Merry Christmas! Dezeen will be back tomorrow with our usual coverage tomorrow – in the meantime, read our Review of 2026. The post Merry Christmas from Dezeen! appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/25/merry-christmas-dezeen-2026/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air",
+   "extract": "seven wooden machines set silk flags in motion inside a chapel in france, turning air currents into a six-and-a-half-minute choreography of ripples, rotations, and falls. The post inside a french chapel, wooden automata set silk in motion to reveal the invisible language of air appeared first on designboom .",
+   "link": "https://www.designboom.com/art/french-chapel-wooden-automata-silk-motion-invisible-language-air-les3cha-pinaffo-pluvinage/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "\"Artisans of the Reiwa Era\" Documentary Showcases Traditional Japanese Wood Construction and Craftsmanship",
+   "extract": "Rinshunkaku is a notable example of early Edo-period residential architecture. Originally built in the Wakayama Prefecture by the Kishu Tokugawa family, the villa was relocated to Sankeien, a traditional Japanese garden in the city of Yokohama , during the Taisho era (1912-1926). The garden was created in the early 20th century by businessman and art patron Sankei Hara and features a number of historic buildings…",
+   "link": "https://www.archdaily.com/1032340/artisans-of-the-reiwa-era-documentary-showcases-traditional-japanese-wood-construction-and-craftsmanship",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Illustrator",
+   "app": "Illustrator",
+   "title": "Recolorier l'illustration",
+   "intro": "Changer toute une palette en une fois.",
+   "steps": [
+    "Sélectionne l'illustration",
+    "Sélection > Modifier les couleurs > Recolorier l'illustration",
+    "Déplace les points de la roue ou change de nuancier"
+   ],
+   "shortcut": "",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/illustrator/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=ceramic"
+ ]
+}
