@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-26",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Métiers d’art · Verre",
+   "title": "Box",
+   "creator": "Tiffany Glass & Decorating Company",
+   "year": "c. 1898–1902",
+   "medium": "Favrile glass, enamel on copper",
+   "image": "https://openaccess-cdn.clevelandart.org/2018.290.a/2018.290.a_web.jpg",
+   "link": "https://clevelandart.org/art/2018.290.a",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "By 1900 Tiffany had expanded his empire by increasing the firm’s production of “fancy goods,” including inkstands, candlesticks, clocks, small boxes, desk sets, tea screens, and other functional objects. Along with the array of artistic glass designs from his factory in Corona, Queens, works in ceramic, bronze, other metals, and even jewelry abounded. These smaller, more affordable luxury items were designed with as much thought to artistry as the great stained glass windows and lamps through which the firm enjoyed unrivaled success."
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Edward McCann Architects transforms 1980s garage into light-filled artist&#039;s studio",
+   "extract": "Edward McCann Architects has added a polycarbonate roof lantern on top of a garage to convert it into a light-filled artist's studio. The post Edward McCann Architects transforms 1980s garage into light-filled artist&#039;s studio appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/26/translucent-artists-studio-edward-mccann-architects/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "students adapt bangladeshi floodplain house into timber pavilion for delft’s botanical garden",
+   "extract": "developed within tu delft’s out of place? studio, the dohar pavilion reconfigures marina tabassum’s donated bangladeshi floodplain house into a temporary, reversible timber structure for delft’s botanical garden. The post students adapt bangladeshi floodplain house into timber pavilion for delft’s botanical garden appeared first on designboom .",
+   "link": "https://www.designboom.com/architecture/students-bangladeshi-floodplain-dohar-house-timber-pavilion-delft-botanical-garden/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "ZuF Building / ALVMTR + Beltrán Miceli Arquitectos",
+   "extract": "The residential complex is organized into two blocks that contain a total of 19 housing units, articulated around a close relationship between architecture, landscape, and the care of shared spaces. The front block features through-units with two bedrooms, favoring cross-ventilation and a direct connection to the outdoors, while the rear block houses the one-bedroom and studio apartments.",
+   "link": "https://www.archdaily.com/1190887/zuf-building-alvmtr-plus-beltran-miceli-arquitectos",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Illustrator",
+   "app": "Illustrator",
+   "title": "Vectoriser un croquis",
+   "intro": "Transformer un dessin scanné en tracé modifiable.",
+   "steps": [
+    "Place l'image puis ouvre Fenêtre > Vectorisation de l'image",
+    "Choisis un préréglage (Croquis ou Noir et blanc)",
+    "Clique sur Développer pour obtenir des tracés"
+   ],
+   "shortcut": "",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/illustrator/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=glass"
+ ]
+}
