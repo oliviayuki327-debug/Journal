@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-27",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Métiers d’art · Textile",
+   "title": "Fragment of Striped Panel",
+   "creator": "",
+   "year": "1900",
+   "medium": "tabby weave, warp ikat; silk",
+   "image": "https://openaccess-cdn.clevelandart.org/1925.498/1925.498_web.jpg",
+   "link": "https://clevelandart.org/art/1925.498",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "One way to make a patterned cloth is to first tie warp threads together and dye them before weaving. The result is a repeating pattern, like a zigzag. Often called ikat, this method is widely practiced across Asia but is uncommon in Africa. Trade with Southeast Asia may have made ikat-dyed fabrics like this striped Gujarati example available to Malagasy weavers as inspiration. As seen in the center case, some historical Malagasy textiles incorporate the related tie-and-dye technique called laimasaka . The “revival” textile Raitra Marosoratra (seen on the far wall) also incorporates the tie-and-dye technique."
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Glass bricks filter daylight into London house extension by THISS Studio",
+   "extract": "London firm THISS Studio has extended a Victorian terrace house in east London, creating a playful kitchen and dining space with a glass-brick facade for a professional chef and his family. The post Glass bricks filter daylight into London house extension by THISS Studio appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/27/crooks-kitchen-thiss-studio/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
+   "extract": "a contemporary reinterpretation of the japanese izakaya, where overlapping ceramic roof tiles, layered fabrics and expressive timber joinery draw inspiration from traditional samurai attire and japanese craftsmanship. The post layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil appeared first on designboom .",
+   "link": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "CITE LEOPARD / LOCALARCHITECTURE",
+   "extract": "La Cité Léopard is the first urban block to be developed as part of the East Carouge Master Plan. On the outskirts of Geneva, an entire section of the city is undergoing transformation. In this historically working-class neighbourhood, the traditional urban block has been reinterpreted around a shared garden courtyard, open to the public and conceived as a green lung for the neighbourhood. By giving prominence to…",
+   "link": "https://www.archdaily.com/1189955/cite-leopard-localarchitecture",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Illustrator",
+   "app": "Illustrator",
+   "title": "Outil Largeur",
+   "intro": "Faire varier l'épaisseur d'un trait, comme à la plume.",
+   "steps": [
+    "Trace un contour",
+    "Choisis l'outil Largeur",
+    "Tire sur le tracé pour élargir ou affiner à l'endroit voulu"
+   ],
+   "shortcut": "Maj + W",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/illustrator/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=textile"
+ ]
+}
