@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-28",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Graphisme",
+   "title": "Raven's Head in Profile",
+   "creator": "Édouard Manet",
+   "year": "1875",
+   "medium": "lithograph",
+   "image": "https://openaccess-cdn.clevelandart.org/1923.215/1923.215_web.jpg",
+   "link": "https://clevelandart.org/art/1923.215",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "Edouard Manet created this lithograph for his friend Stephane Mallarmé’s 1875 French translation of American writer Edgar Allan Poe’s classic poem “The Raven” (1845) about a man mourning his deceased love who is visited by a raven that repeatedly cries, “Nevermore.” Mallarmé’s edition is considered one of the first modern livres d’artistes —books created specifically as works of visual art. Manet created four full-page illustrations, including the scene in which the raven stares at the narrator from the top of the bust of the goddess Athena, and a raven head design used on the book’s cover and on its advertising poster.",
+   "extractLink": "https://fr.wikipedia.org/wiki/%C3%89douard_Manet",
+   "extractSrc": "Wikipédia (fr)"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Folding timber shutters front Cotswolds coach house revamped by Stamp",
+   "extract": "Architecture studio Stamp has renovated a Grade II-listed coach house in the Cotswolds, future-proofing its layout and fronting it with folding timber shutters that nod to its former use. The post Folding timber shutters front Cotswolds coach house revamped by Stamp appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/28/cotswold-coach-house-stamp/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "matt proctor builds electric guitars that look like they grew out of wood",
+   "extract": "drawing on a background in metal sculpture, the portland-based maker approaches instrument-making as an open-ended creative process. The post matt proctor builds electric guitars that look like they grew out of wood appeared first on designboom .",
+   "link": "https://www.designboom.com/design/matt-proctor-electric-guitars-wood-sculptural-interview/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "Culture, Repair, and Shared Ground: The Best Interviews of 2026",
+   "extract": "In 2026, the architectural field has been marked by a dense calendar of events, from the UIA World Congress of Architects in Barcelona to the Sharjah Architecture Triennial , alongside award cycles such as the OBEL Award and the UIA 2030 Award, and the first conversations around the 2027 Venice Architecture Biennale . ArchDaily was present at many of these events, helping shape the debate around the world. Over this…",
+   "link": "https://www.archdaily.com/1190522/culture-repair-and-shared-ground-the-best-interviews-of-2026",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Illustrator",
+   "app": "Illustrator",
+   "title": "Repères commentés",
+   "intro": "Les repères intelligents affichent alignements et distances en direct.",
+   "steps": [
+    "Active-les avec le raccourci",
+    "Déplace un objet près d'un autre",
+    "Suis les indications pour caler précisément"
+   ],
+   "shortcut": "Ctrl/Cmd + U",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/illustrator/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=poster"
+ ]
+}
