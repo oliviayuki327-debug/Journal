@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-30",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Architecture · Dessin",
+   "title": "Nudes in a Landscape",
+   "creator": "Jean-Jacques-François Lebarbier, called Le Barbier L’Aîné",
+   "year": "1781",
+   "medium": "Pen and black ink and watercolor",
+   "image": "https://openaccess-cdn.clevelandart.org/2018.50/2018.50_web.jpg",
+   "link": "https://clevelandart.org/art/2018.50",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "Le Barbier’s watercolor reflects the taste for Neoclassicism in late 18th-century France. In addition to the representation of nude figures, the artist’s admiration for antique art and architecture is also seen in the statuesque group of robed women standing in the central middle ground and the classicizing round temple on the right."
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Wadhal and Max Radford revamp London home with recurring steel-mesh details",
+   "extract": "Architecture studio Wadhal and interior designer Max Radford have transformed The Stepwell House in Stoke Newington for an art collector, introducing a sculptural outdoor staircase and a private gallery. The post Wadhal and Max Radford revamp London home with recurring steel-mesh details appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/30/wadhal-max-radford-stepwell-house/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "&#8216;naked in the bath, we are all the same’: yuval zohar on japan’s onsen culture",
+   "extract": "from historic wooden bathhouses to neighborhood sento, communal bathing in japan brings strangers together, dissolves social hierarchies and offers lessons for the future of public space. The post &#8216;naked in the bath, we are all the same’: yuval zohar on japan’s onsen culture appeared first on designboom .",
+   "link": "https://www.designboom.com/architecture/naked-bath-all-same-yuval-zohar-japan-onsen-culture-sauna-channel-film-interview/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "Stone Veil Residence / BLANKPAGE Architects",
+   "extract": "A house conceived as a sequence of platforms, spaces and experiences, transforming the ritual of entertaining into an architectural promenade. Situated on a prominent hillside overlooking the Mediterranean Sea, north of Beirut, the villa occupies a privileged position within Lebanon's mountainous landscape. Its sloping terrain and expansive views offered an opportunity to establish a strong relationship between…",
+   "link": "https://www.archdaily.com/1190912/stone-veil-residence-blankpage-architects",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Photoshop",
+   "app": "Photoshop",
+   "title": "Objet dynamique = retouche réversible",
+   "intro": "Les filtres et redimensionnements restent modifiables.",
+   "steps": [
+    "Clic droit sur le calque > Convertir en objet dynamique",
+    "Applique tes filtres : ils deviennent des filtres dynamiques",
+    "Double-clique sur l'objet pour rouvrir l'original"
+   ],
+   "shortcut": "",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/photoshop/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=drawing%20architecture"
+ ]
+}
