@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-31",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Objets · Bijou",
+   "title": "Bracelet",
+   "creator": "",
+   "year": "1700s",
+   "medium": "Gold, emeralds, diamonds, and enamel",
+   "image": "https://openaccess-cdn.clevelandart.org/1966.516/1966.516_web.jpg",
+   "link": "https://clevelandart.org/art/1966.516",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "From the beginning of Emperor Jahangir’s reign in 1605, Mughal court culture became increasingly focused on jewels. Gems were the source of much of the court’s wealth, and the diamond mines of the southern regions of the Deccan provided financial incentives for Mughal conquest of those territories. According to European diplomatic accounts, gems were the preferred gift to the emperor. This bracelet was likely produced in the city of Jaipur in northwestern India, which was famed for its jewelry and enamel making and has been known as a major producer of Kundan since the 18th century. Kundan is a traditional form of Indian jewelry wherein gemstones are set into gold foil. Emeralds, like the stones seen here, arrived in India from Colombia via Portuguese merchants in Goa."
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "UNS designs Baku pedestrian bridge to bolster city&#039;s &quot;social life&quot;",
+   "extract": "Dutch architecture studio UNS has completed the Baku White City Pedestrian Bridge in Azerbaijan, creating a wide deck with seating to encourage passersby to linger. The post UNS designs Baku pedestrian bridge to bolster city&#039;s &quot;social life&quot; appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2026/12/31/uns-baku-white-city-bridge/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "the intimacy of spoons and how they can change the taste of food",
+   "extract": "experiments with the weight and material of cutlery reveal how the design of a spoon can influence flavor and our perception of a meal. The post the intimacy of spoons and how they can change the taste of food appeared first on designboom .",
+   "link": "https://www.designboom.com/design/intimacy-spoons-how-changes-taste-food-cutlery/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "Radically Collective: The Legacy of Cuba's Microbrigadas Housing Program",
+   "extract": "In the 1970s, Cuba faced a severe nationwide housing shortage due to population growth, rural-to-urban migration, and the degradation of existing housing stock. The government's answer was a system that pulled ordinary workers off their regular jobs and put them on building sites instead. This program, known as the Microbrigadas (microbrigades) , reshaped entire districts of Havana , where they combined collective…",
+   "link": "https://www.archdaily.com/1183812/radically-collective-the-legacy-of-cubas-microbrigadas-housing-program",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Photoshop",
+   "app": "Photoshop",
+   "title": "Estampiller tous les calques visibles",
+   "intro": "Crée un calque fusionné sans toucher à tes calques d'origine.",
+   "steps": [
+    "Place-toi tout en haut de la pile",
+    "Utilise le raccourci pour obtenir une copie aplatie",
+    "Retouche ce calque ou applique un filtre dessus"
+   ],
+   "shortcut": "Ctrl/Cmd + Alt/Opt + Maj + E",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/photoshop/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=jewelry"
+ ]
+}
