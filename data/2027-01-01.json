@@ -1,0 +1,59 @@
+{
+ "date": "2027-01-01",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Métiers d’art · Bois",
+   "title": "Headrest",
+   "creator": "",
+   "year": "1800s–1900s",
+   "medium": "Wood",
+   "image": "https://openaccess-cdn.clevelandart.org/2010.198/2010.198_web.jpg",
+   "link": "https://clevelandart.org/art/2010.198",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "The shape of this four-legged headrest alludes to cattle, whether bull, ox, or cow. This reference services from the fact that these animals are a source of wealth but also act as mediators between the living and the dead. In earlier days, both headrests and cattle were used in dowry transactions."
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Happy new year from Dezeen!",
+   "extract": "Happy new year from Dezeen! We'll be back tomorrow, but in the meantime, you can dig into our review of the best architecture, design and interiors of 2026. The post Happy new year from Dezeen! appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2027/01/01/happy-new-year-2027/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "self-locking oyster-shell bioconcrete modules form artificial coral reef system in china’s waters",
+   "extract": "co-designed with local divers, fishers, and marine biologists, chengjun li’s xreef restores degraded coral reefs off china’s weizhou island. The post self-locking oyster-shell bioconcrete modules form artificial coral reef system in china’s waters appeared first on designboom .",
+   "link": "https://www.designboom.com/design/self-locking-oyster-shell-bioconcrete-modules-artificial-coral-reef-system-china-waters-chengjun-li/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "Beyond the Lines: 11 Tennis Projects from Clubhouses to Stadiums",
+   "extract": "A tennis court is typically considered a clearly defined sports facility with precise dimensions, surfaces and rules of play. The modern form of the game emerged in the 1870s when the Welsh army officer, Walter Clopton Wingfield , helped to codify and popularise lawn tennis by patenting a portable court in 1874 . This early emphasis on portability suggests a different approach to the relationship between the sport…",
+   "link": "https://www.archdaily.com/1189888/beyond-the-lines-11-tennis-projects-from-clubhouses-to-stadiums",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Photoshop",
+   "app": "Photoshop",
+   "title": "Dupliquer et isoler des calques",
+   "intro": "Deux gestes avec la touche Alt/Option qui font gagner du temps.",
+   "steps": [
+    "Alt/Opt + glisser un calque : le duplique",
+    "Alt/Opt + clic sur l'œil d'un calque : l'isole",
+    "Refais le geste pour tout réafficher"
+   ],
+   "shortcut": "Alt/Opt + clic sur l'œil",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/photoshop/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=woodwork"
+ ]
+}
