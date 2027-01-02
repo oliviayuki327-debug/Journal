@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-02",
+ "cards": [
+  {
+   "type": "oeuvre",
+   "kicker": "Architecture",
+   "title": "Architecture",
+   "creator": "Marie Bracquemond",
+   "year": "1878",
+   "medium": "black chalk on pale pink wove paper",
+   "image": "https://openaccess-cdn.clevelandart.org/2023.165/2023.165_web.jpg",
+   "link": "https://clevelandart.org/art/2023.165",
+   "credit": "Cleveland Museum of Art (CC0)",
+   "extract": "Marie Bracquemond was among a few women artists within the Impressionist circle. After exhibiting at the Salon from a relatively young age, she married the printmaker Félix Bracquemond and met artists such as Claude Monet and Edgar Degas through his friendship with them. This drawing is one of several compositions related to Muses of the Arts , one of Bracquemond’s best known works, featuring personifications of various artforms—such as, here, architecture. The completed work was featured in the Exposition Universelle in 1878, while the related drawings, possibly including this one, were singled out for praise in the 1879 Impressionist group exhibition.",
+   "extractLink": "https://fr.wikipedia.org/wiki/Marie_Bracquemond",
+   "extractSrc": "Wikipédia (fr)"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Dezeen",
+   "title": "Limestone bricks and timber enclose garden potting shed and sauna in London",
+   "extract": "Architecture studio Soak referenced Victorian greenhouses when designing this garden pavilion in London, which houses a potting shed, sauna and shower within its limestone-brick walls. The post Limestone bricks and timber enclose garden potting shed and sauna in London appeared first on Dezeen .",
+   "link": "https://www.dezeen.com/2027/01/02/soak-potting-shed-sauna/",
+   "credit": "Dezeen"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · Designboom",
+   "title": "rotated wooden panels wrap public restroom by XBTW among trees in china",
+   "extract": "west park public restroom divides utility functions into three curved concrete volumes wrapped in subtly rotated wood-grain panels. The post rotated wooden panels wrap public restroom by XBTW among trees in china appeared first on designboom .",
+   "link": "https://www.designboom.com/architecture/rotated-wooden-panels-public-restroom-xbtw-office-trees-china/",
+   "credit": "Designboom"
+  },
+  {
+   "type": "actu",
+   "kicker": "Actualité · ArchDaily",
+   "title": "Planalto House / Grupo CRBN",
+   "extract": "Casa Planalto was born from a contradiction: a lot whose front faces south, but whose best light, views, and privacy lie toward the back. The project is built around this initial tension, turning an unfavorable condition into an opportunity to redefine how a linear single-story layout is inhabited.",
+   "link": "https://www.archdaily.com/1191146/planalto-house-grupo-crbn",
+   "credit": "ArchDaily"
+  },
+  {
+   "type": "astuce",
+   "kicker": "Astuce Photoshop",
+   "app": "Photoshop",
+   "title": "Remplir selon le contenu",
+   "intro": "Supprimer un élément gênant sur une photo de site.",
+   "steps": [
+    "Sélectionne l'élément au lasso",
+    "Ouvre la boîte Remplir et choisis « Contenu pris en compte »",
+    "Valide, puis retouche les raccords au tampon si besoin"
+   ],
+   "shortcut": "Maj + F5",
+   "credit": "Adobe",
+   "link": "https://helpx.adobe.com/fr/photoshop/tutorials.html"
+  }
+ ],
+ "debug": [
+  "Met: 410 https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&isPublicDomain=true&q=architecture"
+ ]
+}
